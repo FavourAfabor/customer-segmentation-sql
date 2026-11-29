@@ -1,6 +1,6 @@
 # Turning Data into Gold: Customer Segmentation with SQL & Economics
 
-🔍 Not all customers are created equal — and that’s okay.  
+🔍 Not all customers are created equal and that’s okay.  
 The real power is knowing who’s who, and how best to serve them.
 
 In this project, I used **SQL** and the **AdventureWorks2012** database to segment customers into **Gold, Silver, and Bronze** tiers based on their total purchase value.
